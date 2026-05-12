@@ -1,0 +1,17 @@
+# ── Core Framework ────────────────────────────────────────────────
+langchain
+langchain-core
+langchain-community
+
+# ── Cohere Integrations ───────────────────────────────────────────
+langchain-cohere
+cohere
+
+# ── Vector Database ───────────────────────────────────────────────
+chromadb
+
+# ── PDF Processing ────────────────────────────────────────────────
+pdfminer.six
+
+# ── Data Validation ───────────────────────────────────────────────
+pydantic==1.10.8
